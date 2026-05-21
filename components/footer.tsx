@@ -29,19 +29,19 @@ export function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
-          <div className="space-y-4">
+          <div className="space-y-4 flex flex-col items-center md:items-start">
             <Link href="/" className="flex items-center gap-2">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary">
                 <span className="text-xl font-bold text-primary-foreground">F</span>
               </div>
               <span className="text-xl font-bold text-foreground">FinanceAcademy</span>
             </Link>
-            <p className="text-sm text-muted-foreground leading-relaxed">
+            <p className="text-sm text-muted-foreground leading-relaxed text-center md:text-left">
               Premium online skill development platform for finance professionals. Master your financial career with live courses.
             </p>
             
             {/* App Downloads */}
-            <div className="space-y-2">
+            <div className="space-y-2 flex flex-col items-center md:items-start">
               <p className="text-sm font-semibold text-foreground">Download Our App</p>
               <div className="flex gap-2">
                 <button className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-2 text-xs text-secondary-foreground hover:bg-secondary/80">
@@ -60,7 +60,7 @@ export function Footer() {
             </div>
 
             {/* Social Links */}
-            <div className="space-y-2">
+            <div className="space-y-2 flex flex-col items-center md:items-start">
               <p className="text-sm font-semibold text-foreground">Connect With Us</p>
               <div className="flex gap-2">
                 {socialLinks.map((social) => (
@@ -78,9 +78,9 @@ export function Footer() {
           </div>
 
           {/* Quick Links */}
-          <div>
+          <div className="flex flex-col items-center md:items-start"> 
             <h3 className="mb-4 text-sm font-semibold text-foreground">Quick Links</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-3 flex flex-col items-center md:items-start">
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link
@@ -95,9 +95,9 @@ export function Footer() {
           </div>
 
           {/* Company */}
-          <div>
+          <div className="flex flex-col items-center md:items-start">
             <h3 className="mb-4 text-sm font-semibold text-foreground">Company</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-3 flex flex-col items-center md:items-start">
               {companyLinks.map((link) => (
                 <li key={link.href}>
                   <Link
@@ -112,9 +112,9 @@ export function Footer() {
           </div>
 
           {/* Contact */}
-          <div>
+          <div className="flex flex-col items-center md:items-start">
             <h3 className="mb-4 text-sm font-semibold text-foreground">Contact</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-3 flex flex-col items-center md:items-start">
               <li className="flex items-start gap-3 text-sm text-muted-foreground">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                 <span>support@financeacademy.com</span>
@@ -137,7 +137,7 @@ export function Footer() {
             <p className="text-sm text-muted-foreground">
               {new Date().getFullYear()} FinanceAcademy. All rights reserved.
             </p>
-            <div className="flex gap-6">
+            <div className="flex gap-6 ">
               <Link href="/privacy" className="text-sm text-muted-foreground hover:text-primary">
                 Privacy
               </Link>

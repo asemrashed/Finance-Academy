@@ -141,7 +141,7 @@ export function FeaturedCourses() {
         </div>
 
         {/* Courses Grid */}
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {courses.map((course, index) => (
             <motion.div
               key={course.id}
